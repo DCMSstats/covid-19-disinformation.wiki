@@ -2,6 +2,6 @@
 
 ## Pages
 * Getting Started
- - A guide to start mining reddit using the PRAW library in Python
+  - A guide to start mining reddit using the PRAW library in Python
 * Resources
- - Useful links for further reading
+  - Useful links for further reading
