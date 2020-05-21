@@ -22,7 +22,7 @@ If you have been given the `praw.ini` file then you need to place this file eith
 * In the current working directory
 * In the launching user’s config directory
 
-
+The second option is the prefered method but either will work. The second method will vary depending on wehat system you run, Windows, OSC or Linux. See [PRAW Documentation](https://praw.readthedocs.io/en/latest/getting_started/configuration/prawini.html) for guidance for your system.
 
 
 
