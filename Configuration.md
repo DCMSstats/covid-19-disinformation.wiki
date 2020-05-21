@@ -16,13 +16,17 @@ reddit = praw.Reddit(client_id="my client id",
 
 This method exposes the Authentication keys publicly as they are included in the GitHub code. 
 
-Authentication can also be provide din an `praw.ini` configuration file. To run the code you will need to provide this. You can obtain this by talking to a member of the team involved in this project. Alternatively you can provide your own authentication. TO provide your own then look at the [reddit documentation](Reddit’s API wiki page).
+Authentication can also be provided in an `praw.ini` configuration file. To run the code in this project you will need to provide this. 
+> It is recommended to use a `praw.ini` file in order to keep your authentication information separate from your code.
 
-If you have been given the `praw.ini` file then you need to place this file either:
+You can obtain this by talking to a member of the team involved in this project.
+Alternatively you can provide your own authentication. To provide your own then look at the [reddit documentation](https://github.com/reddit-archive/reddit/wiki/API).
+
+Once you have the `praw.ini` file then you need to place this file either:
 * In the current working directory
 * In the launching user’s config directory
 
-The second option is the prefered method but either will work. The second method will vary depending on wehat system you run, Windows, OSC or Linux. See [PRAW Documentation](https://praw.readthedocs.io/en/latest/getting_started/configuration/prawini.html) for guidance for your system.
+The second option is the preferred method but either will work. This will vary depending on what system you run, Windows, OSC or Linux. See [PRAW Documentation](https://praw.readthedocs.io/en/latest/getting_started/configuration/prawini.html) for guidance for your system.
 
 
 
