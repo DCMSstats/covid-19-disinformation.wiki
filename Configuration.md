@@ -1,4 +1,4 @@
-To access reddit you need,
+To access reddit you will need,
 
 1. Client ID & Client Secret:These two values are needed to access Reddit’s API as a script application ).
 
